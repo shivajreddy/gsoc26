@@ -1,0 +1,20 @@
+# Sensitive information
+*.pdf
+*.docx
+*_private.md
+credentials/
+
+# IDE
+# Emacs backup files
+*~
+# Emacs auto-save files
+#*#
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.bak
+drafts_backup/
